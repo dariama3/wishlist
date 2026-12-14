@@ -18,5 +18,9 @@ const WISHES = String.raw`
 
 [vitamins] Pumpkin seed oil NOW 1000 мг, 100 капсул - https://allegro.pl/oferta/now-foods-pumpkin-seed-oil-1000mg-olej-z-nasion-dyni-prostata-100kap-13211867167 | 49,90 zł
 
-[vitamins] pumpkin seed (oil) - https://miododkulmy.pl/produkt/olej-z-pestek-dyni/?attribute_waga=250+ml&gad_source=1&gad_campaignid=22651219150 | 89,90 zł
+[home] pumpkin seed (oil) - https://miododkulmy.pl/produkt/olej-z-pestek-dyni/?attribute_waga=250+ml&gad_source=1&gad_campaignid=22651219150 | 89,90 zł
+
+[beauty] Sky Watering Cryo Cream Mask - https://ksisters.pl/uk/product/differ-deeper-sky-watering-cryo-cream-mask?sku=2109170 | 100 zł
+
+[beauty] The Ordinary - Multi Peptide Serum for Hair Density - https://cosibella.pl/pl/products/the-ordinary-1111 | 109 zł
 `;
