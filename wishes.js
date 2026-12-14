@@ -22,5 +22,5 @@ const WISHES = String.raw`
 
 [beauty] Sky Watering Cryo Cream Mask - https://ksisters.pl/uk/product/differ-deeper-sky-watering-cryo-cream-mask?sku=2109170 | 100 zł
 
-[beauty] The Ordinary - Multi Peptide Serum for Hair Density - https://cosibella.pl/pl/products/the-ordinary-1111 | 109 zł
+[beauty] The Ordinary Multi Peptide Serum for Hair Density - https://cosibella.pl/pl/products/the-ordinary-1111 | 109 zł
 `;
